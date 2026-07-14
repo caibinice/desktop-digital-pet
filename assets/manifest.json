@@ -1,0 +1,41 @@
+{
+  "frame_size": [
+    192,
+    208
+  ],
+  "action_frame_count": 60,
+  "source_atlas": "E:\\Documents\\AI\\codex\\hatch-pets\\jintuan\\final\\spritesheet.webp",
+  "states": {
+    "rest": {
+      "frames": 1,
+      "max_frame_bytes": 46681,
+      "total_bytes": 46681
+    },
+    "blink": {
+      "frames": 60,
+      "max_frame_bytes": 48188,
+      "total_bytes": 2780945
+    },
+    "head_shake": {
+      "frames": 60,
+      "max_frame_bytes": 47754,
+      "total_bytes": 2779980
+    },
+    "walk_right": {
+      "frames": 60,
+      "max_frame_bytes": 29165,
+      "total_bytes": 1558246
+    },
+    "walk_left": {
+      "frames": 60,
+      "max_frame_bytes": 29897,
+      "total_bytes": 1603107
+    },
+    "hover": {
+      "frames": 60,
+      "max_frame_bytes": 25366,
+      "total_bytes": 1448333
+    }
+  },
+  "interpolation": "60 FPS action strips with stable poses, micro-motion, safe padding, and binary alpha"
+}

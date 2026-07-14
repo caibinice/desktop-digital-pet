@@ -1,0 +1,13 @@
+{
+  "display_scale": 1,
+  "render_fps": 60,
+  "always_on_top": true,
+  "alpha_threshold": 128,
+  "idle_sequence_delay_seconds": 5,
+  "idle_blink_seconds": 2.0,
+  "idle_pause_seconds": 2.5,
+  "idle_head_shake_seconds": 2.0,
+  "idle_walk_seconds": 3,
+  "idle_walk_distance": 48
+}
+
